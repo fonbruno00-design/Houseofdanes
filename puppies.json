@@ -1,0 +1,59 @@
+[
+    { "name": "Puppy 1", "fee": 1200, "image": "images/puppy1.jpg" },
+    { "name": "Puppy 2", "fee": 1250, "image": "images/puppy2.jpg" },
+    { "name": "Puppy 3", "fee": 1300, "image": "images/puppy3.jpg" },
+    { "name": "Puppy 4", "fee": 1350, "image": "images/puppy4.jpg" },
+    { "name": "Puppy 5", "fee": 1400, "image": "images/puppy5.jpg" },
+    { "name": "Puppy 6", "fee": 1450, "image": "images/puppy6.jpg" },
+    { "name": "Puppy 7", "fee": 1500, "image": "images/puppy7.jpg" },
+    { "name": "Puppy 8", "fee": 1550, "image": "images/puppy8.jpg" },
+    { "name": "Puppy 9", "fee": 1600, "image": "images/puppy9.jpg" },
+    { "name": "Puppy 10", "fee": 1650, "image": "images/puppy10.jpg" },
+    { "name": "Puppy 11", "fee": 1700, "image": "images/puppy11.jpg" },
+    { "name": "Puppy 12", "fee": 1750, "image": "images/puppy12.jpg" },
+    { "name": "Puppy 13", "fee": 1800, "image": "images/puppy13.jpg" },
+    { "name": "Puppy 14", "fee": 1850, "image": "images/puppy14.jpg" },
+    { "name": "Puppy 15", "fee": 1900, "image": "images/puppy15.jpg" },
+    { "name": "Puppy 16", "fee": 1950, "image": "images/puppy16.jpg" },
+    { "name": "Puppy 17", "fee": 2000, "image": "images/puppy17.jpg" },
+    { "name": "Puppy 18", "fee": 2050, "image": "images/puppy18.jpg" },
+    { "name": "Puppy 19", "fee": 2100, "image": "images/puppy19.jpg" },
+    { "name": "Puppy 20", "fee": 2150, "image": "images/puppy20.jpg" },
+    { "name": "Puppy 21", "fee": 1200, "image": "images/puppy21.jpg" },
+    { "name": "Puppy 22", "fee": 1250, "image": "images/puppy22.jpg" },
+    { "name": "Puppy 23", "fee": 1300, "image": "images/puppy23.jpg" },
+    { "name": "Puppy 24", "fee": 1350, "image": "images/puppy24.jpg" },
+    { "name": "Puppy 25", "fee": 1400, "image": "images/puppy25.jpg" },
+    { "name": "Puppy 26", "fee": 1450, "image": "images/puppy26.jpg" },
+    { "name": "Puppy 27", "fee": 1500, "image": "images/puppy27.jpg" },
+    { "name": "Puppy 28", "fee": 1550, "image": "images/puppy28.jpg" },
+    { "name": "Puppy 29", "fee": 1600, "image": "images/puppy29.jpg" },
+    { "name": "Puppy 30", "fee": 1650, "image": "images/puppy30.jpg" },
+    { "name": "Puppy 31", "fee": 1700, "image": "images/puppy31.jpg" },
+    { "name": "Puppy 32", "fee": 1750, "image": "images/puppy32.jpg" },
+    { "name": "Puppy 33", "fee": 1800, "image": "images/puppy33.jpg" },
+    { "name": "Puppy 34", "fee": 1850, "image": "images/puppy34.jpg" },
+    { "name": "Puppy 35", "fee": 1900, "image": "images/puppy35.jpg" },
+    { "name": "Puppy 36", "fee": 1950, "image": "images/puppy36.jpg" },
+    { "name": "Puppy 37", "fee": 2000, "image": "images/puppy37.jpg" },
+    { "name": "Puppy 38", "fee": 2050, "image": "images/puppy38.jpg" },
+    { "name": "Puppy 39", "fee": 2100, "image": "images/puppy39.jpg" },
+    { "name": "Puppy 40", "fee": 2150, "image": "images/puppy40.jpg" }
+]
+
+function populatePuppyGrid() {
+    const grid = document.getElementById('puppy-grid');
+    puppies.forEach(p => {
+        const card = document.createElement('div');
+        card.className = 'puppy-card';
+        card.innerHTML = `
+      <img src="${p.src}" alt="Great Dane Puppy ${p.name}" onclick="openModal('${p.src}', '${p.name}', '${p.fee}')">
+      <h3>${p.name}</h3>
+      <p>Adoption Fee: ${p.fee}</p>
+    `;
+        grid.appendChild(card);
+    });
+}
+
+// Call this when your page loads
+window.addEventListener('DOMContentLoaded', populatePuppyGrid);

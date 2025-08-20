@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Available Puppies | Great Dane Puppies</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="favicon.icon.JPG">
+</head>
+
+
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a href="index.html" class="logo">🐾HOME OF DANES🐾</a>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="puppies.html">Available Puppies</a>
+                <a href="care.html">Care Guide</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="menu-btn" aria-label="Toggle Menu" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <main class="container page">
+        <h1>Available Puppies</h1>
+        <p>Click any puppy to see a larger photo and details. Replace the images in the <code>images/</code> folder with your own when ready.</p>
+
+        <div class="controls">
+            <input type="search" id="search" placeholder="Search by name..." oninput="filterPuppies()" />
+            <select id="sort" onchange="sortPuppies()">
+        <option value="name-asc">Sort: Name A–Z</option>
+        <option value="name-desc">Sort: Name Z–A</option>
+        <option value="fee-asc">Sort: Fee Low→High</option>
+        <option value="fee-desc">Sort: Fee High→Low</option>
+      </select>
+        </div>
+
+        <div id="puppy-grid" class="grid"></div>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane5.JPG', 'Harley', '$600')">
+                <img src="dane 3.JPG" alt="Great Dane Puppy Harley">
+                <h3>Harley</h3>
+                <p>Adoption Fee: $600</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('images/puppy1.jpg', 'Harley', '$600')">
+                <img src="dane2.jpg.JPG" alt="Great Dane Puppy Harley">
+                <h3>Harley</h3>
+                <p>Adoption Fee: $600</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('images/puppy1.jpg', 'Harley', '$600')">
+                <img src="dane4.JPG" alt="Great Dane Puppy Harley">
+                <h3>Merle</h3>
+                <p>Adoption Fee: $600</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+            <div id="puppy-grid" class="grid">
+                <div class="puppy-card" onclick="openModal('images/puppy1.jpg', 'Harley', '$600')">
+                    <img src="dane5.JPG" alt="Great Dane Puppy Harley">
+                    <h3>Harley</h3>
+                    <p>Adoption Fee: $600</p>
+                    <div class="hero-actions">
+                        <a href="contact.html" class="btn">Message Us</a>
+                    </div>
+                </div>
+            </div>
+            <p class="concept"><strong>1. Mercedes Vision</strong><br>
+                <img src="concept-mercedes.jpg" alt="Mercedes">
+            </p>
+
+
+
+
+            <!-- Modal -->
+            <div id="modal" class="modal" aria-hidden="true" onclick="closeModal(event)">
+                <div class="modal-content">
+                    <button class="close" onclick="closeModal(event)">×</button>
+                    <img id="modal-img" alt="Selected puppy">
+                    <div class="modal-info">
+                        <h3 id="modal-name"></h3>
+                        <p id="modal-fee"></p>
+                        <a href="contact.html" class="btn">Adopt this Puppy</a>
+                    </div>
+                </div>
+            </div>
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> Great Dane Puppies. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
